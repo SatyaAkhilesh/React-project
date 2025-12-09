@@ -1,0 +1,10 @@
+.button{
+    background-color: aquamarine;
+    color:red;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+    
+}
